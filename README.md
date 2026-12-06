@@ -1,6 +1,9 @@
-# CORTEX AI
+<p align="center">
+  <img src="assets/branding/pearai-mark.svg" alt="Emblème PearAI issu du dépôt cortex-code de Frankenstein Labs" width="112">
+</p>
 
-## L’ingénierie ne s’arrête pas à une réponse.
+<h1 align="center">CORTEX AI</h1>
+<p align="center"><strong>L’ingénierie ne s’arrête pas à une réponse.</strong></p>
 
 **Cortex AI transforme une intention logicielle en travail d’ingénierie orchestré.**
 
@@ -234,6 +237,8 @@ Certains tests nécessitent des services ou environnements supplémentaires. Con
 **Cortex AI** est l’identité produit portée par Frankenstein Labs pour cette distribution. Cette identité exprime la direction et le positionnement du produit ; elle ne prétend pas renommer rétroactivement chaque package, namespace ou composant existant.
 
 Le dépôt contient une base de code issue de l’**OpenHands Software Agent SDK**, avec ses noms de packages et une part de son historique. Le projet source est [OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk). Le rebranding n’efface pas cette provenance : les avis de droit d’auteur et les conditions de licence applicables aux composants repris doivent être conservés. Consultez [`LICENSE`](LICENSE) et les notices propres aux composants avant toute redistribution.
+
+L’emblème affiché en tête est le **PearAI logo mark**, extrait de [`resources/branding/pearai-mark.svg` dans Frankenstein-Labs/cortex-code](https://github.com/Frankenstein-Labs/cortex-code/blob/main/resources/branding/pearai-mark.svg). La copie SVG est conservée dans [`assets/branding/pearai-mark.svg`](assets/branding/pearai-mark.svg).
 
 ## La suite
 
